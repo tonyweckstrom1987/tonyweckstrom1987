@@ -1,6 +1,8 @@
 # Hei, olen Tony 👋
 
-Ohjelmistokehittäjäopiskelija Helsingistä (Taitotalo), aiemmin lähihoitaja. Rakennan avoimen lähdekoodin työkaluja tekoälyagenteille (MCP-palvelimet, LLM-infra) ja etsin työharjoittelupaikkaa vuodelle 2027 (AI-infra, backend tai terveysteknologia).
+Ohjelmistokehittäjäopiskelija Helsingistä (Taitotalo), aiemmin lähihoitaja. Rakennan avoimen lähdekoodin työkaluja tekoälyagenteille (MCP-palvelimet, LLM-infra) ja etsin työssäoppimispaikkaa 2.2.2027 alkavalle täysipäiväiselle jaksolle (AI-infra, backend tai terveysteknologia). Paikka on palkaton.
+
+📫 tony.weckstrom1987@gmail.com · [LinkedIn](https://www.linkedin.com/in/tony-weckstrom-2a182418b/)
 
 ## Projektit
 
