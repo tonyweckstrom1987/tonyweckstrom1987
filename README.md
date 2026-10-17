@@ -1,22 +1,37 @@
 # Hei, olen Tony 👋
 
-Ohjelmistokehittäjäopiskelija Helsingistä (Taitotalo), aiemmin lähihoitaja. Rakennan avoimen lähdekoodin työkaluja tekoälyagenteille (MCP-palvelimet, LLM-infra) ja etsin työssäoppimispaikkaa 2.2.2027 alkavalle täysipäiväiselle jaksolle (AI-infra, backend tai terveysteknologia). Paikka on palkaton.
+Ohjelmistokehittäjäopiskelija Helsingistä (Taitotalo), aiemmin lähihoitaja. Rakennan avoimen lähdekoodin työkaluja tekoälyagenteille: MCP-palvelimia, testityökaluja ja pientä, turvallista agenttiinfraa. Etsin työssäoppimispaikkaa 2.2.2027 alkavalle täysipäiväiselle jaksolle (AI-infra, backend tai terveysteknologia). Paikka on palkaton.
 
-📫 tony.weckstrom1987@gmail.com · [LinkedIn](https://www.linkedin.com/in/tony-weckstrom-2a182418b/)
+**In English:** Software developer student in Helsinki, former practical nurse. I build open-source tools for AI agents: MCP servers, test tooling for LLM apps, and small, safe agent infrastructure. Everything below is public, tested in CI, and ships with an honest "alternatives and why this" section. Looking for a full-time work placement starting 2 Feb 2027 (AI infra, backend or health tech; unpaid).
 
-## Projektit
+📫 tony.weckstrom1987@gmail.com · [LinkedIn](https://www.linkedin.com/in/tony-weckstrom-2a182418b/) · [Portfolio](https://tonyweckstrom1987.github.io)
 
-- **[mcp-server-git-history](https://github.com/tonyweckstrom1987/mcp-server-git-history)**: MCP-palvelin, joka antaa tekoälyagenteille työkalut Git-historian lukemiseen ja hakemiseen (julkaistu npm:ssä ja virallisessa MCP-rekisterissä).
-- **[mcp-model-router](https://github.com/tonyweckstrom1987/mcp-model-router)**: MCP-palvelin, joka täydentää LiteLLM:ää — mallin valinta tehtävätyypin mukaan, kulutuksen seuranta ja eval-vertailu.
-- **[cli_project](https://github.com/tonyweckstrom1987/cli_project)**: CLI-chatbot, joka käyttää MCP:tä dokumenttien hallintaan Claude API:n kanssa.
-- **[gitstandup-ai](https://github.com/tonyweckstrom1987/gitstandup-ai)**: muuntaa Git-commit-historian AI:n avulla standup-, LinkedIn- tai oppimispäiväkirjayhteenvedoksi.
-- **[github-linkedin-post](https://github.com/tonyweckstrom1987/github-linkedin-post)**: hakee GitHub-repot ja muotoilee niistä LinkedIn-postausluonnoksen.
-- **[harjoittelutracker](https://github.com/tonyweckstrom1987/harjoittelutracker)**: Node.js/Express + SQLite -sovellus harjoittelupaikkahakemusten seurantaan.
+## MCP-työkalut
+
+- **[mcp-server-git-history](https://github.com/tonyweckstrom1987/mcp-server-git-history)**: antaa tekoälyagenteille työkalut Git-historian lukemiseen ja hakemiseen. Julkaistu npm:ssä ja virallisessa MCP-rekisterissä.
+- **[mcp-doctor](https://github.com/tonyweckstrom1987/mcp-doctor)**: terveystarkastus MCP-palvelimelle: kättely, työkaluskeemojen lint ja savuajo. CLI ja GitHub Action. `npx @tonyweckstrom/mcp-doctor`
+- **[mcp-model-router](https://github.com/tonyweckstrom1987/mcp-model-router)**: täydentää LiteLLM:ää: mallin valinta tehtävätyypin mukaan, kulutuksen seuranta ja eval-vertailu.
+- **[mcp-homelab](https://github.com/tonyweckstrom1987/mcp-homelab)**: vain-luku-MCP-palvelin Proxmox VE:lle (kontit, tila, resurssit). Vain GET-pyyntöjä.
+- **[mcp-server-starter](https://github.com/tonyweckstrom1987/mcp-server-starter)**: TypeScript-pohja MCP-palvelimille: testit, GitHub Actions ja julkaisuputki valmiina.
+
+## Testaus ja evalit
+
+- **[evalkit](https://github.com/tonyweckstrom1987/evalkit)**: ajaa saman prompt-sarjan usealla mallilla ja kaataa CI:n vain regressioihin (vertailu edelliseen hyväksyttyyn ajoon). CLI ja GitHub Action. `npx @tonyweckstrom/evalkit`
+- **[llm-cassette](https://github.com/tonyweckstrom1987/llm-cassette)**: tallentaa LLM-kutsujen vastaukset kerran ja toistaa ne testeissä: nopeat, ilmaiset ja toistettavat testit ilman verkkoa. `npm i -D @tonyweckstrom/llm-cassette`
+
+## AI-infra ja agentit
+
+- **[holvi](https://github.com/tonyweckstrom1987/holvi)**: tunnusvälittäjä agenteille. Agentti saa rajatut vain-luku-työkalut (GitHub, Gmail) mutta ei koskaan näe avaimia. Oikeudet lähde-IP:n mukaan, loki ilman salaisuuksia, hälytykset.
+- **[agentti-pohja](https://github.com/tonyweckstrom1987/agentti-pohja)**: pohja pienille, turvallisille agenteille puhtaalla Pythonilla: kulukatot koodissa, työkaluton LLM-asiakas, "en tiedä" hyväksyttynä tuloksena ja kovennetut systemd-pohjat.
+
+Kotona pyörii oma palvelin (Proxmox, LXC-kontit, Tailscale, LiteLLM), jolla ajan näitä ja pieniä agentteja. Periaate: kriittiset rajat, kuten kulukatot ja oikeudet, ovat koodissa eivätkä promptissa.
+
+## Miten työskentelen
+
+- **Ensin tarkistan, onko sama jo tehty.** Jokaisessa julkaistussa repossa on "Vaihtoehtoja ja miksi tämä" -osio, jossa nimeän vastineet ja kerron rehellisesti, milloin kannattaa valita jokin niistä.
+- **Testit ja CI jokaisessa.** Paketit testataan siinä muodossa, jossa käyttäjä ne saa: pakkaus, asennus puhtaaseen ympäristöön, ajo. Kriittisille riveille teen mutaatiotestauksen: rikon koodin tahallaan ja katson, huomaavatko testit.
+- **Rajoitukset kirjoitetaan näkyviin.** Tietoturvatyökalujen README kertoo myös, mitä ne eivät suojaa.
 
 ## Teknologiat
 
-JavaScript · TypeScript · Python · Node.js · MCP (Model Context Protocol) · Git · GitHub Actions · SQLite
-
-## Linkit
-
-- Portfolio: [tonyweckstrom1987.github.io](https://tonyweckstrom1987.github.io)
+TypeScript · Python · JavaScript · Node.js · MCP (Model Context Protocol) · GitHub Actions · pytest · vitest · SQLite · Linux, Proxmox, systemd
