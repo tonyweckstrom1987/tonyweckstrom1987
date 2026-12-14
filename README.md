@@ -6,6 +6,11 @@ Ohjelmistokehittäjäopiskelija Helsingistä (Taitotalo), aiemmin lähihoitaja. 
 
 📫 tony.weckstrom1987@gmail.com · [LinkedIn](https://www.linkedin.com/in/tony-weckstrom-2a182418b/) · [Portfolio](https://tonyweckstrom1987.github.io)
 
+## Kirjoitukset
+
+- **[Agenttini raportoi tuloksia, joita se ei koskaan saanut](kirjoitukset/2026-12-14-agentti-keksi-tulosteet.md)**: miten selvitin kontrollikokeilla, miksi agentti keksi tulosteita, ja mitä sääntö ja lipuntarkistin korjasivat.
+- **[Tekoälyagenttien jono kuusi viikkoa käytössä](kirjoitukset/2026-12-14-agenttijono-kuusi-viikkoa.md)**: kolme katkosta, mitä ne opettivat ja mitä mittaan nyt.
+
 ## MCP-työkalut
 
 - **[mcp-server-git-history](https://github.com/tonyweckstrom1987/mcp-server-git-history)**: antaa tekoälyagenteille työkalut Git-historian lukemiseen ja hakemiseen. Julkaistu npm:ssä ja virallisessa MCP-rekisterissä.
