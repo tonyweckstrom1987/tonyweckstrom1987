@@ -8,6 +8,7 @@ Ohjelmistokehittäjäopiskelija Helsingistä (Taitotalo), aiemmin lähihoitaja. 
 
 ## Kirjoitukset
 
+- **[Lopetin tulosteiden kopioinnin agentin ja Clauden välillä](kirjoitukset/2026-12-18-lopetin-tulosteiden-kopioinnin.md)**: miten palvelin alkoi viedä agentin laatuluvut suoraan Claudelle ja mitä tarkastaja-agentti löysi matkan varrella.
 - **[Agenttini raportoi tuloksia, joita se ei koskaan saanut](kirjoitukset/2026-12-14-agentti-keksi-tulosteet.md)**: miten selvitin kontrollikokeilla, miksi agentti keksi tulosteita, ja mitä sääntö ja lipuntarkistin korjasivat.
 - **[Tekoälyagenttien jono kuusi viikkoa käytössä](kirjoitukset/2026-12-14-agenttijono-kuusi-viikkoa.md)**: kolme katkosta, mitä ne opettivat ja mitä mittaan nyt.
 
