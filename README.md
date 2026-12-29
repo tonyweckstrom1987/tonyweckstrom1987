@@ -16,7 +16,7 @@ Ohjelmistokehittäjäopiskelija Helsingistä (Taitotalo), aiemmin lähihoitaja. 
 
 - **[mcp-server-git-history](https://github.com/tonyweckstrom1987/mcp-server-git-history)**: antaa tekoälyagenteille työkalut Git-historian lukemiseen ja hakemiseen. Julkaistu npm:ssä ja virallisessa MCP-rekisterissä.
 - **[mcp-doctor](https://github.com/tonyweckstrom1987/mcp-doctor)**: terveystarkastus MCP-palvelimelle: kättely, työkaluskeemojen lint ja savuajo. CLI ja GitHub Action. `npx @tonyweckstrom/mcp-doctor`
-- **[mcp-model-router](https://github.com/tonyweckstrom1987/mcp-model-router)**: täydentää LiteLLM:ää: mallin valinta tehtävätyypin mukaan, kulutuksen seuranta ja eval-vertailu.
+- **[mcp-model-router](https://github.com/tonyweckstrom1987/mcp-model-router)**: täydentää LiteLLM:ää: mallin valinta tehtävätyypin mukaan, kulutuksen seuranta ja eval-vertailu. [Mitattu vertailu kahdesta mallista](https://tonyweckstrom1987.github.io/kirjoitukset/eval-vertailu.html).
 - **[mcp-homelab](https://github.com/tonyweckstrom1987/mcp-homelab)**: vain-luku-MCP-palvelin Proxmox VE:lle (kontit, tila, resurssit). Vain GET-pyyntöjä.
 - **[mcp-server-starter](https://github.com/tonyweckstrom1987/mcp-server-starter)**: TypeScript-pohja MCP-palvelimille: testit, GitHub Actions ja julkaisuputki valmiina.
 
@@ -24,6 +24,8 @@ Ohjelmistokehittäjäopiskelija Helsingistä (Taitotalo), aiemmin lähihoitaja. 
 
 - **[evalkit](https://github.com/tonyweckstrom1987/evalkit)**: ajaa saman prompt-sarjan usealla mallilla ja kaataa CI:n vain regressioihin (vertailu edelliseen hyväksyttyyn ajoon). CLI ja GitHub Action. `npx @tonyweckstrom/evalkit`
 - **[llm-cassette](https://github.com/tonyweckstrom1987/llm-cassette)**: tallentaa LLM-kutsujen vastaukset kerran ja toistaa ne testeissä: nopeat, ilmaiset ja toistettavat testit ilman verkkoa. `npm i -D @tonyweckstrom/llm-cassette`
+- **[llm-stopcheck](https://github.com/tonyweckstrom1987/llm-stopcheck)**: huomaa kielimallin hiljaiset epäonnistumiset: katkennut tai tyhjä vastaus, loppunut päättelybudjetti ja sisältösuodattimen esto. Python-kirjasto ja CLI. `pip install llm-stopcheck`
+- **[ai-pr-reviewer-action](https://github.com/tonyweckstrom1987/ai-pr-reviewer-action)**: GitHub Action, joka kirjoittaa pull requestista yhden tekoälykommentin. Kova tokenkatto, "en tiedä" hyväksyttynä vastauksena, eikä PR:n koodia ajeta.
 
 ## AI-infra ja agentit
 
